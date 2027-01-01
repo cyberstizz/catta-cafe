@@ -1,0 +1,23 @@
+{
+  "name": "catta-cafe",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "menu:sql": "node scripts/menu-sql.mjs"
+  },
+  "dependencies": {
+    "@fontsource/krona-one": "^6.0.0",
+    "@fontsource/montserrat": "^6.0.1",
+    "@fontsource/oleo-script": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.2.0",
+    "vite": "^7.3.8"
+  }
+}
