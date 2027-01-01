@@ -17,7 +17,10 @@ export default function Room() {
             <h2>Pull up a chair</h2>
             <p>Exposed brick, warm lamps, wooden tables. Stay for a cappuccino, or gather the table for breakfast.</p>
           </div>
-          <Photo className="room-small" file="pastry-counter.jpg" alt="The pastry counter at Catta" label="Your pastry counter photo" />
+          <figure className="room-dish">
+            <Photo className="room-small" file="cachapa.jpg" alt="A golden corn cachapa filled with cheese, on a green plate" label="Your cachapa photo" />
+            <figcaption>Venezuelan cachapa, Saturdays and Sundays</figcaption>
+          </figure>
         </div>
       </div>
     </section>

@@ -1,6 +1,13 @@
-Drop the cafe's photos in this folder with these exact names:
+The cafe's photos. Swap any of them by saving a new one with the same name:
 
-  dining-room.jpg      (wide photo of the room)
-  pastry-counter.jpg   (wide photo of the pastry case)
+  berries-napoleon.jpg   (upright)
+  pistachio-loaf.jpg     (upright)
+  pear-almond-tart.jpg   (upright)
+  tiramisu.jpg           (upright)
+  cachapa.jpg            (wide)
 
-Each one replaces its labeled box on the page. No code changes needed.
+Still needed:
+
+  dining-room.jpg        (wide photo of the room)
+
+It replaces its labeled box on the page. No code changes needed.
