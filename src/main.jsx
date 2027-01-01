@@ -12,9 +12,11 @@ import App from './App.jsx'
 import CustomerApp from './order/CustomerApp.jsx'
 import CounterApp from './order/CounterApp.jsx'
 import DemoApp from './order/DemoApp.jsx'
+import { isLive } from './order/api.js'
 
 // Four pages: the website, customer ordering, the counter, and both side by side.
-const PAGES = { '/order': CustomerApp, '/counter': CounterApp, '/demo': DemoApp }
+// Until Supabase is connected, /order shows both sides too, so there is always a counter to answer.
+const PAGES = { '/order': isLive ? CustomerApp : DemoApp, '/counter': CounterApp, '/demo': DemoApp }
 const Page = PAGES[window.location.pathname.replace(/\/+$/, '')] || App
 
 createRoot(document.getElementById('root')).render(
